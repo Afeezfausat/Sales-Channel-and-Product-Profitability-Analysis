@@ -1,0 +1,3 @@
+This project analyzes sales performance and product profitability across different customer channels. The goal is to identify which sales channels generate the highest revenue, which products contribute most to profitability, and where potential inefficiencies or underperforming products exist.
+
+Using Power Query for data preparation and Power BI for visualization, the dashboard provides a comprehensive analysis of revenue, gross profit margins, and product performance across multiple customer types and time periods. These insights help businesses optimize sales strategies, prioritize high-performing products, and improve overall profitability.
